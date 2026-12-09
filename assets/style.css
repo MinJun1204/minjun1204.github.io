@@ -1,0 +1,74 @@
+:root {
+  --bg: #fcfcfa;
+  --fg: #1d1d1f;
+  --muted: #6b6b70;
+  --line: #e6e4df;
+  --accent: #2f5d8a;
+  --card: #ffffff;
+  --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+  --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #151618; --fg: #e8e8e6; --muted: #9a9aa0; --line: #2c2d31; --accent: #8db7e3; --card: #1c1d20; }
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 4.5rem; }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.65 var(--sans); }
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.wrap { max-width: 820px; margin: 0 auto; padding: 0 1.5rem; }
+
+.site-header { position: sticky; top: 0; z-index: 10; background: color-mix(in srgb, var(--bg) 88%, transparent); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+.nav { display: flex; align-items: center; justify-content: space-between; height: 3.5rem; }
+.brand { font-family: var(--serif); font-size: 1.15rem; color: var(--fg); font-weight: 600; }
+.nav ul { display: flex; gap: 1.25rem; list-style: none; margin: 0; padding: 0; font-size: .93rem; }
+.nav ul a { color: var(--muted); }
+.nav ul a:hover { color: var(--fg); text-decoration: none; }
+
+section { padding: 2.5rem 0 1rem; }
+h1, h2, h3 { font-family: var(--serif); font-weight: 600; line-height: 1.25; }
+h1 { font-size: 2.2rem; margin: 0 0 .25rem; }
+h2 { font-size: 1.45rem; margin: 0 0 1.1rem; padding-bottom: .4rem; border-bottom: 1px solid var(--line); }
+
+.hero { display: grid; grid-template-columns: 180px 1fr; gap: 2.25rem; align-items: start; padding-top: 3.5rem; }
+.photo { width: 180px; height: 180px; border-radius: 50%; object-fit: cover; }
+.photo.placeholder { display: grid; place-items: center; background: var(--line); color: var(--muted); font-size: .9rem; }
+.role { color: var(--muted); margin: 0 0 1rem; }
+.links { display: flex; flex-wrap: wrap; gap: .5rem 1.1rem; font-size: .95rem; }
+
+.news { list-style: none; padding: 0; margin: 0; }
+.news li { display: grid; grid-template-columns: 5.5rem 1fr; padding: .3rem 0; }
+.news time, .when { color: var(--muted); font-variant-numeric: tabular-nums; font-size: .92rem; }
+
+.note { color: var(--muted); font-size: .85rem; margin: -.6rem 0 .5rem; }
+.year { font-size: 1.05rem; color: var(--muted); margin: 1.4rem 0 .5rem; }
+.pubs { list-style: none; padding: 0; margin: 0; }
+.pubs li { padding: .65rem 0; border-bottom: 1px dashed var(--line); }
+.pubs li:last-child { border-bottom: 0; }
+.pub-title { font-weight: 600; }
+.pub-authors { font-size: .95rem; }
+.pub-venue { font-size: .92rem; color: var(--muted); display: flex; flex-wrap: wrap; gap: .25rem .9rem; }
+.pub-links { display: inline-flex; gap: .6rem; }
+.pub-links a::before { content: "["; color: var(--muted); }
+.pub-links a::after { content: "]"; color: var(--muted); }
+.badge { font-family: var(--sans); font-size: .72rem; font-weight: 600; color: #a1471f; background: #fbeee6; padding: .05rem .45rem; border-radius: 999px; vertical-align: middle; }
+@media (prefers-color-scheme: dark) { .badge { color: #f3b08e; background: #3a2419; } }
+
+.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 1rem; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 1rem 1.2rem; }
+.card h3 { margin: 0 0 .35rem; font-size: 1.1rem; }
+.card p { margin: 0 0 .6rem; font-size: .95rem; }
+
+.timeline { list-style: none; padding: 0; margin: 0 0 1rem; }
+.timeline li { display: grid; grid-template-columns: 8.5rem 1fr; padding: .4rem 0; }
+
+.footer { color: var(--muted); font-size: .85rem; padding: 2rem 1.5rem 3rem; border-top: 1px solid var(--line); margin-top: 2rem; }
+
+@media (max-width: 640px) {
+  .nav ul { gap: .8rem; font-size: .85rem; }
+  .nav ul li:nth-child(2) { display: none; }
+  .hero { grid-template-columns: 1fr; gap: 1.25rem; padding-top: 2rem; }
+  .photo { width: 120px; height: 120px; }
+  .news li, .timeline li { grid-template-columns: 1fr; }
+  h1 { font-size: 1.8rem; }
+}

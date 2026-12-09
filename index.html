@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- TODO: 이름과 한 줄 소개로 바꾸기 -->
+  <title>Your Name · Researcher</title>
+  <meta name="description" content="Personal website of Your Name, system researcher at the Scalable Systems Software Lab, Yonsei University.">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="wrap nav">
+      <a class="brand" href="#top">Your Name</a>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#news">News</a></li>
+        <li><a href="#publications">Publications</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="top" class="wrap">
+    <!-- ============ ABOUT ============ -->
+    <section id="about" class="hero">
+      <!-- TODO: assets/profile.jpg 에 사진을 넣으면 자동으로 표시됩니다 -->
+      <img class="photo" src="assets/profile.jpg" alt="Portrait of Your Name"
+           onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'photo placeholder',textContent:'Photo'}))">
+      <div>
+        <h1>Your Name</h1>
+        <p class="role">System Researcher · <a href="https://cslab.yonsei.ac.kr">Scalable Systems Software Lab</a>, Yonsei University</p>
+        <p>
+          [PLACEHOLDER] I am a system researcher at the Scalable Systems Software Lab, Yonsei University.
+          Two or three sentences about your research will go here.
+        </p>
+        <p class="links">
+          <a href="mailto:minjun.k@yonsei.ac.kr">Email</a>
+          <a href="assets/cv.pdf">CV</a>
+          <a href="https://github.com/MinJun1204">GitHub</a>
+        </p>
+      </div>
+    </section>
+
+    <!-- ============ NEWS ============ -->
+    <section id="news">
+      <h2>News</h2>
+      <ul class="news">
+        <li><time>2026.12</time> Launched this website.</li>
+        <li><time>2026.xx</time><!-- TODO: 채택 연월 --> Our paper on fast-forwarding LSM-tree dataset loading was accepted to <strong>FAST 2027</strong>.</li>
+      </ul>
+    </section>
+
+    <!-- ============ PUBLICATIONS ============ -->
+    <!-- 목록은 data/publications.js 에서 관리합니다 -->
+    <section id="publications">
+      <h2>Publications</h2>
+      <p class="note">* equal contribution</p>
+      <div id="pub-list"><noscript>Please enable JavaScript to see the publication list.</noscript></div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>[Project name]</h3>
+          <p>[PLACEHOLDER] One or two sentences on what it does and why it matters.</p>
+          <a href="#">Code</a>
+        </article>
+        <article class="card">
+          <h3>[Project name]</h3>
+          <p>[PLACEHOLDER] One or two sentences on what it does and why it matters.</p>
+          <a href="#">Demo</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ EDUCATION / CV ============ -->
+    <section id="cv">
+      <h2>Education &amp; Experience</h2>
+      <ul class="timeline">
+        <li><span class="when">20xx – present</span><span><strong>System Researcher</strong>, Scalable Systems Software Lab, Yonsei University</span></li>
+        <li><span class="when">20xx – 20xx</span><span><strong>[Degree]</strong>, [Institution]</span></li>
+      </ul>
+      <p><a href="assets/cv.pdf">Full CV (PDF) →</a></p>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section id="contact">
+      <h2>Contact</h2>
+      <p><a href="mailto:minjun.k@yonsei.ac.kr">minjun.k@yonsei.ac.kr</a><br>Scalable Systems Software Lab, Yonsei University, Seoul, Korea</p>
+    </section>
+  </main>
+
+  <footer class="wrap footer">
+    <p>© <span id="year"></span> Your Name</p>
+  </footer>
+
+  <script src="data/publications.js"></script>
+  <script src="assets/main.js"></script>
+</body>
+</html>
