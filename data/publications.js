@@ -15,8 +15,8 @@ const ME = "Minjun Kim";
 const PUBLICATIONS = [
   {
     title: "Fast-Forwarding LSM-Tree Dataset Loading for Fast and Realistic Benchmarking",
-    authors: ["Minjun Kim", "[Coauthors]"], // TODO: 저자 순서대로
-    venue: "25th USENIX Conference on File and Storage Technologies (FAST '27), Renton, WA, USA, February 2027",
+    authors: ["Donghyun Ko", "Minwoo Ahn", "Minjun Kim", "Dongjoo Shin", "Gaeul Kim", "Euiseong Seo", "Jinkyu Jeong"],
+    venue: "Proceedings of the 25th USENIX Conference on File and Storage Technologies (FAST '27), Renton, WA, USA, Feb 23–25, 2027",
     year: 2027,
     links: { conference: "https://www.usenix.org/conference/fast27" },
     note: "To appear",
