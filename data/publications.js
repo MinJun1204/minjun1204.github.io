@@ -10,12 +10,12 @@
     links    : { 이름: 주소 } 형태. 예: { pdf: "...", code: "...", arXiv: "..." }
     note     : (선택) "To appear", "Best Paper" 같은 강조 문구
 */
-const ME = "Your Name"; // TODO: 사이트에 쓸 이름
+const ME = "Minjun Kim";
 
 const PUBLICATIONS = [
   {
     title: "Fast-Forwarding LSM-Tree Dataset Loading for Fast and Realistic Benchmarking",
-    authors: ["Your Name", "[Coauthors]"], // TODO: 저자 순서대로
+    authors: ["Minjun Kim", "[Coauthors]"], // TODO: 저자 순서대로
     venue: "25th USENIX Conference on File and Storage Technologies (FAST '27), Renton, WA, USA, February 2027",
     year: 2027,
     links: { conference: "https://www.usenix.org/conference/fast27" },
